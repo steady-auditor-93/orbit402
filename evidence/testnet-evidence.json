@@ -1,0 +1,62 @@
+{
+  "network": "stellar-testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "accounts": {
+    "owner": "GAUFKZQD5YO447YMQLFICD7BUXHBOGXB6J6CXVFOAT3VGWNPVGU3UB5B",
+    "provider": "GDKQMONLDPSI5CGEMDXFDZEK2N6VOMYIHH7XHMEXUSUAUQZXCIENOUN4",
+    "agent": "GDTUBOBC5JNTKNEW3G3365YL66CC3Y6AIA72VER4EKNOGLXBB44COTYU"
+  },
+  "delegation": {
+    "daily_cap_stroops": 2000000,
+    "per_call_cap_stroops": 1000000,
+    "expiry_ledger": 6472138
+  },
+  "purchases": [
+    {
+      "service": "forecast",
+      "tx_hash": "38901b16eaafc439c08d9145f5aad3edb11f41288a870f1234b9b745589acd24",
+      "ledger": 6372141,
+      "paid_stroops": 500000,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/38901b16eaafc439c08d9145f5aad3edb11f41288a870f1234b9b745589acd24",
+      "receipt": {
+        "service": "forecast",
+        "tx_hash": "38901b16eaafc439c08d9145f5aad3edb11f41288a870f1234b9b745589acd24",
+        "ledger": 6372141,
+        "paid_stroops": 500000,
+        "nonce": 1811122235
+      },
+      "data": {
+        "city": "Shanghai",
+        "temp_c": 15.6,
+        "condition": "windy",
+        "wind_kph": 4.4,
+        "source": "orbit402-demo-forecast"
+      }
+    },
+    {
+      "service": "sentiment",
+      "tx_hash": "cfe0b41583d3ac169a20a867c000901bd820f6c2c0c7b77c6ccf1a27f0a7f1de",
+      "ledger": 6372143,
+      "paid_stroops": 300000,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/cfe0b41583d3ac169a20a867c000901bd820f6c2c0c7b77c6ccf1a27f0a7f1de",
+      "receipt": {
+        "service": "sentiment",
+        "tx_hash": "cfe0b41583d3ac169a20a867c000901bd820f6c2c0c7b77c6ccf1a27f0a7f1de",
+        "ledger": 6372143,
+        "paid_stroops": 300000,
+        "nonce": 1057092817
+      },
+      "data": {
+        "text": "great bullish moon win",
+        "score": 1.0,
+        "positive_hits": 4,
+        "negative_hits": 0,
+        "source": "orbit402-demo-sentiment"
+      }
+    }
+  ],
+  "over_budget_refusal": {
+    "refused": "price 500000 exceeds per-call cap 100000",
+    "tx_sent": false
+  }
+}

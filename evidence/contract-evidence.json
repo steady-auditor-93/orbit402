@@ -1,0 +1,62 @@
+{
+  "network": "stellar-testnet",
+  "rpc": "https://soroban-testnet.stellar.org",
+  "txs": {
+    "upload_wasm": {
+      "hash": "837bf15c32cc19b2c917477b6f3d20a5fe7feae374e6888207f398d9eb7d1795",
+      "ledger": 6372316,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/837bf15c32cc19b2c917477b6f3d20a5fe7feae374e6888207f398d9eb7d1795"
+    },
+    "create_contract": {
+      "hash": "3cf25d92ac0c82046a0d3627c1baa84eaa46ff1b472c4d94c7457863a72585ab",
+      "ledger": 6372317,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/3cf25d92ac0c82046a0d3627c1baa84eaa46ff1b472c4d94c7457863a72585ab"
+    },
+    "init": {
+      "hash": "988445a21ea41d00fb75118faa0f71cb74eb1b2be1dec74b60e393c55b793f84",
+      "ledger": 6372318,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/988445a21ea41d00fb75118faa0f71cb74eb1b2be1dec74b60e393c55b793f84"
+    },
+    "register_service": {
+      "hash": "a0d00302995335bca9c1235866ab9188ab356ffc5659716174d239acdfca5b83",
+      "ledger": 6372319,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/a0d00302995335bca9c1235866ab9188ab356ffc5659716174d239acdfca5b83"
+    },
+    "delegate": {
+      "hash": "280291b790a6779c92a9b24c0bf3f3d0e09560acd7cabb8f96a7604100fa9b2e",
+      "ledger": 6372320,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/280291b790a6779c92a9b24c0bf3f3d0e09560acd7cabb8f96a7604100fa9b2e"
+    },
+    "pay": {
+      "hash": "9142b0b3619f6cc9f775d2ee9e4af901f395602177c8054e0ccde640f355cfd8",
+      "ledger": 6372321,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/9142b0b3619f6cc9f775d2ee9e4af901f395602177c8054e0ccde640f355cfd8"
+    }
+  },
+  "accounts": {
+    "payer": "GAUFKZQD5YO447YMQLFICD7BUXHBOGXB6J6CXVFOAT3VGWNPVGU3UB5B",
+    "payee": "GDKQMONLDPSI5CGEMDXFDZEK2N6VOMYIHH7XHMEXUSUAUQZXCIENOUN4",
+    "agent": "GDTUBOBC5JNTKNEW3G3365YL66CC3Y6AIA72VER4EKNOGLXBB44COTYU"
+  },
+  "wasm_sha256": "47fc89a1025844830ecdcd4b42e21532da29226f3397cb211efa2fa0f9c6fed0",
+  "contract_id": "CAQGMH33BFDMYEY7NSJ5GLW2GOFBFNYYMFJLUHOLB7PRZFAVH5EPO3J6",
+  "contract_explorer": "https://stellar.expert/explorer/testnet/contract/CAQGMH33BFDMYEY7NSJ5GLW2GOFBFNYYMFJLUHOLB7PRZFAVH5EPO3J6",
+  "native_sac": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "delegation": {
+    "daily_cap_stroops": 2000000,
+    "per_call_cap_stroops": 1000000,
+    "expiry_ledger": 6472319
+  },
+  "views": {
+    "service_total_calls": 1,
+    "service_total_earned_stroops": 500000,
+    "agent_spent_today_stroops": 500000,
+    "receipt": {
+      "agent": "<Address [type=ACCOUNT, address=GDTUBOBC5JNTKNEW3G3365YL66CC3Y6AIA72VER4EKNOGLXBB44COTYU]>",
+      "amount": 500000,
+      "ledger": 6372321,
+      "nonce": 1001,
+      "service": "forecast"
+    }
+  }
+}
